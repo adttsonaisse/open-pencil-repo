@@ -33,8 +33,8 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("OpenPencil_${pkgver}_amd64.deb")
 source=(
-  "OpenPencil_${pkgver}_amd64.deb::https://github.com/open-pencil/open-pencil/releases/download/v${pkgver}/OpenPencil_${pkgver}_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/open-pencil/open-pencil/v${pkgver}/LICENSE"
+  "OpenPencil_${pkgver}_amd64.deb::https://github.com/open-pencil/open-pencil/releases/download/v0.18.0/OpenPencil_0.18.0_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/open-pencil/open-pencil/v0.18.0/LICENSE"
 )
 sha256sums=(
   'c2b24f0c690f9b7fdb7d8619e1c348b4d98c34392a5fb176f01ae481e9f077da'
